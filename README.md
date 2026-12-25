@@ -7,7 +7,7 @@ See the HTTP response headers, server software and IP of the site you're visitin
 
 Manifest V3, no dependencies. Works in Chrome and Firefox 140+.
 
-<a href="https://go8.eu/app/server-spy"><img src=".github/go8-firefox-chromium.svg" alt="Download from go8 for Firefox and Chromium" height="48"></a>
+<a href="https://go8.eu/app/server-spy"><img src="https://go8.eu/badge/server-spy.svg" alt="Download from go8" height="48"></a>
 
 ![Server Spy popup](preview.png)
 
